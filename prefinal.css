@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(243, 240, 234);
+}
+
+header {
+    background-color: rgb(96, 93, 83);
+    margin: 30px 30px 30px 30px;
+    padding: 5px;
+}
+h1 {
+    margin: 30px 30px;
+    color: rgb(247, 251, 255);
+}
+.one {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+nav ul{
+    display: flex;
+    background-color: rgb(96, 93, 83);
+    justify-content: ceneter;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+nav a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: 10px;
+    font-size: 20px;
+}
+nav a:hover {
+    color: white;
+    background-color: rgb(149, 141, 119);
+}
+main {
+    background-color: rgb(252, 252, 252);
+    margin: 50px 190px 50px 190px;
+}
+.placetitle {
+    text-align: center;
+    font-size: large;
+}
+
+.subtitle {
+    margin: 30px;
+    margin-top: 20px;
+}
+.content {
+    background-color: rgb(199, 209, 199);
+    padding:5px 5px 5px;
+    margin: 20px 20px;
+}
+table {
+    margin: 50px;
+    padding: 10px;
+    
+}
+caption {
+    margin: 10px;
+}

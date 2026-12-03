@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My favorite sightseeing spots</title>
+    <link rel="stylesheet" href="prefinal.css">
+</head>
+<body>
+    <header><h1>My favorite World Heritage Sites</h1></header>
+    <div class="one">
+        <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="miyajima.html">Miyajima</a></li>
+            <li><a href="angkor.html">Angkor Wat</a></li>
+            <li><a href="machu.html">Machu Picchu</a></li>
+            <li><a href="petora.html">Petra ruins</a></li>
+            <li><a href="statue.html">Statu of Liberty</a></li>
+        </ul>
+        </nav>
+    </div>
+    <main>
+        <div class="subtitle">
+            <h2>About this web page</h2>
+        </div>
+        <div class="content">
+            <p>I love visiting contries and going to World Heritage Sites! In this site, you will find great sightseeing and you will want to go there!</p>
+        </div>
+        
+        <div>
+            <p>
+                (<a href="https://whc.unesco.org/en/list/" target="_blank" rel="noopener noreferrer">UNESCO</a>).
+            </p>
+        </div>
+
+        <form action="formprocessing.html" method="post">
+            <fieldset>
+                <legend>Form</legend>
+            <div class="form-row">
+                <label>Name</label>
+                <input type = "text" name = "fullname" placeholder = "Full Name">
+            </div>
+
+            <div class="form-row">
+                <label for ="email">Email</label>
+                <input type="text" name = "email" >
+            </div>
+
+            <div class="form-row">
+                <label for = "password">Password</label>
+                <input type = "password" name="pass">
+            </div>
+
+            <div class="form-row">
+                <label for ="phoneNum">Phone Number</label>
+                <input type="tel" name = "phoneNum" placeholder="+01">
+            </div>
+
+            <div class="check-row">
+                <div class="spacer">Gender:</div>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="male"> Female</label>
+            </div>
+
+            <div class="form-row">
+                <label for = "state">Place: Which do you wanna go?</label>
+                <select name = "place" id = "place">
+                    <option value="blank">-------</option>
+                    <option value="HI">Miyajima</option>
+                    <option value="AK">Angkor Wat</option>
+                    <option value="CA">Machu Picchu</option>
+                    <option value="DE">Petra ruins</option>
+                    <option value="ID">Statu of Liberty</option>
+                </select>
+            </div>
+    
+                <div class="form-row">
+                    <label for="comments">Any Comments: What makes you want to visit?</label>
+                    <textarea name="comments"></textarea>
+                </div>
+
+                <div>
+                    <input type="submit" value="submit">
+                </div>
+                </fieldset>
+            </div>
+        </form>
+        
+    </main>
+    <footer>
+        <p>&copy; 2026 Kyosuke Kurokawa</p>
+    </footer>
+</body>
+</html>
