@@ -11,7 +11,7 @@
     <div class="one">
         <nav>
         <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" class="now">Home</a></li>
             <li><a href="miyajima.html">Miyajima</a></li>
             <li><a href="angkor.html">Angkor Wat</a></li>
             <li><a href="machu.html">Machu Picchu</a></li>
@@ -21,77 +21,90 @@
         </nav>
     </div>
     <main>
+
+        <div class="organizep">
+            <video src="angkorv-1.mov" autoplay loop muted playsinline></video>
+            <img src="angkorp1.jpg" alt="angkorwat photo1">
+            <img src="angkorp2.jpg" alt="Angkor wat photo2">
+            <img src="fujip1.JPG" alt="Mt.Fuji's photo">
+            <video src="fujiv1.mov" autoplay loop muted playsinline></video>
+            <img src="fujip2.JPG" alt="Fuji's photo2">
+        </div>
+        
         <div class="subtitle">
             <h2>About this web page</h2>
         </div>
         <div class="content">
-            <p>I love visiting different countries and exploring
-                World Heritage Sites. These places have unique histories,
-                beautiful architecture, and amazing natural scenery.
-                In this website, I will introduce five fascinating
-                destinations that I would love to visit.
+            <p class="each-sentence">
+                I believe that traveling is one of the best ways to learn about different cultures and histories. World Heritage Sites are especially interesting because they preserve important places that have influenced human civilization.
+            </p>
+
+            <p class="each-sentence">
+                Each page has something unique to offer. Some places are famous for their ancient architecture, while others are known for their natural beauty or cultural traditions. By learning about these destinations, you can understand how people lived in the past and how different cultures developed.
+            </p>
+
+            <p class="each-sentence">
+                In this website, I will introduce five World Heritage Sites that I would like to visit and I have visited. I will explain their histories, important features, and reasons why they attract visitors from around the world.
             </p>
         </div>
         
-        <div>
-            <p>
-                (<a href="https://whc.unesco.org/en/list/" target="_blank" rel="noopener noreferrer">UNESCO</a>).
-            </p>
-        </div>
 
-        <form action="formprocessing.html" method="post">
+        <form id="travelForm" onsubmit="return validateForm(event)">
             <fieldset>
-                <legend>Form</legend>
-            <div>
-                <label for="fullname">Name</label>
-                <input type = "text" name = "fullname" placeholder = "Full Name">
+                <div id="message"></div>
+                <legend>Travel Form</legend>
+
+
+            <div class="form-row">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="fullname" required>
             </div>
 
-            <div>
-                <label for ="email">Email</label>
-                <input type="text" name = "email" >
+            <div class="form-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
             </div>
 
-            <div>
-                <label for = "password">Password</label>
-                <input type = "password" name="pass">
+            <div class="form-row">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="pass" required>
             </div>
 
-            <div>
-                <label for ="phoneNum">Phone Number</label>
-                <input type="tel" name = "phoneNum" placeholder="+01">
+            <div class="form-row">
+                <label for="phoneNum">Phone Number</label>
+                <input type="tel" id="phoneNum" name="phoneNum" placeholder="+01" required>
             </div>
 
             <div>
                 <div class="spacer">Gender:</div>
                 <label><input type="radio" name="gender" value="male"> Male</label>
-                <label><input type="radio" name="gender" value="male"> Female</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
             </div>
 
             <div>
-                <label for = "state">Place: Which do you wanna go?</label>
+                <label for = "place">Place: Which do you wanna go?</label>
                 <select name = "place" id = "place">
                     <option value="blank">-------</option>
                     <option value="HI">Miyajima</option>
                     <option value="AK">Angkor Wat</option>
                     <option value="CA">Machu Picchu</option>
                     <option value="DE">Petra ruins</option>
-                    <option value="ID">Statu of Liberty</option>
+                    <option value="ID">Statue of Liberty</option>
                 </select>
             </div>
     
                 <div>
                     <label for="comments">Any Comments: What makes you want to visit?</label>
-                    <textarea name="comments"></textarea>
+                    <textarea name="comments" id="comments"></textarea>
                 </div>
 
                 <div>
                     <input type="submit" value="submit">
                 </div>
                 </fieldset>
-            </div>
         </form>
-        
+        <script src="script.js">
+        </script>
     </main>
     <footer>
         <p>&copy; 2026 Kyosuke Kurokawa</p>
